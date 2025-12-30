@@ -1,0 +1,5 @@
+{
+  "name": "ISP Manager Pro",
+  "description": "A professional ISP payment management dashboard inspired by Stripe, featuring client management, payment tracking, and AI-driven insights.",
+  "requestFramePermissions": []
+}
